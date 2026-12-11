@@ -1,0 +1,26 @@
+html { scroll-behavior: smooth; }
+body { font-family: "Baloo Bhaijaan 2", sans-serif; }
+section { scroll-margin-top: 5rem; }
+.bubble {
+  position: relative;
+  background: #fff;
+  border: 4px solid #1f2a5c;
+  border-radius: 2.5rem;
+}
+.bubble::after {
+  content: "";
+  position: absolute;
+  bottom: -18px;
+  right: 3rem;
+  width: 30px;
+  height: 30px;
+  background: #fff;
+  border: solid #1f2a5c;
+  border-width: 0 4px 4px 0;
+  transform: rotate(45deg);
+}
+:focus-visible { outline: 3px solid #ff6b6b; outline-offset: 3px; }
+button:disabled { cursor: default; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#eef6ff" />
+  <meta name="description" content="تواصل - مساحة تعليمية لتنمية مهارات اللغة والتواصل لدى الأطفال من خلال أنشطة ممتعة وتدريبات هادفة." />
+  <title>نتكلم ونلعب | تنمية مهارات التخاطب للأطفال</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: '#1f2a5c',
+            sky: '#eef6ff',
+            sun: '#ffc93c',
+            coral: '#ff6b6b',
+            teal: '#0f766e'
+          },
+          fontFamily: { baloo: ['Baloo Bhaijaan 2', 'sans-serif'] }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-sky text-ink text-lg leading-relaxed font-baloo">
+  <header class="sticky top-0 z-10 bg-white/95 shadow-sm">
+    <nav class="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-2 px-5 py-3">
+      <a href="#top" class="text-2xl font-extrabold">نتكلم ونلعب 🗣️</a>
+      <div class="flex flex-wrap gap-4 text-base font-bold">
+        <a href="#about">البحث</a>
+        <a href="#skills">المهارات</a>
+        <a href="#game">اللعبة</a>
+        <a href="#parents">للأهل</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top" class="mx-auto max-w-5xl space-y-24 px-5 py-14">
+    <section class="grid items-center gap-10 md:grid-cols-[3fr_2fr]">
+      <div class="bubble p-8 sm:p-12">
+        <h1 class="text-4xl font-extrabold leading-snug sm:text-5xl">كل كلمة جديدة تبدأ بلعبة</h1>
+        <p class="mt-4">أنشطة بسيطة تساعد طفلك ينمي مهارات اللغة والتخاطب وهو مبسوط.</p>
+        <a href="#game" class="mt-6 inline-block rounded-full bg-sun px-8 py-3 font-bold">يلا نلعب</a>
+      </div>
+      <div class="text-center text-9xl" aria-hidden="true">🧒<span class="text-6xl">أ ب ت</span></div>
+    </section>
+
+    <section id="about">
+      <h2 class="mb-4 text-3xl font-extrabold">عن البحث</h2>
+      <p class="max-w-2xl">هذا الموقع جزء من بحث ماجستير يهدف إلى تنمية مهارات اللغة والتخاطب لدى الأطفال من خلال أنشطة تفاعلية يشارك فيها الأهل.</p>
+      <dl id="research-details" class="mt-6 grid gap-4 rounded-3xl bg-white p-6 sm:grid-cols-2"></dl>
+    </section>
+
+    <section id="skills">
+      <h2 class="mb-6 text-3xl font-extrabold">المهارات اللي بنشتغل عليها</h2>
+      <div id="skills-list" class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3"></div>
+    </section>
+
+    <section id="game" class="mx-auto max-w-xl rounded-[2.5rem] bg-white p-6 sm:p-10">
+      <h2 class="mb-6 text-center text-3xl font-extrabold">لعبة أول حرف</h2>
+      <div id="game-content" class="text-center" aria-live="polite"></div>
+    </section>
+
+    <section id="parents">
+      <h2 class="mb-4 text-3xl font-extrabold">نصائح للأهل</h2>
+      <ul id="tips-list" class="max-w-2xl list-disc space-y-2 pr-6"></ul>
+    </section>
+  </main>
+
+  <footer class="bg-ink px-5 py-10 text-center text-white">
+    <p>الموقع للتوعية والتدريب المنزلي، ولا يغني عن تقييم أخصائي التخاطب.</p>
+    <p class="mt-2">للتواصل: <a id="contact-email" class="underline" href="mailto:your-email@example.com">your-email@example.com</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
